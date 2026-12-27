@@ -17,5 +17,5 @@ jobs:
         working-directory: proje
       - uses: actions/upload-artifact@v4
         with:
-          name: kelimelerim
+          name: studywords
           path: proje/build/outputs/apk/debug/*.apk
